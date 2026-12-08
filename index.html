@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Penora PVC pencere, kapı, sürme ve panjur sistemleri. Mersin'de kaliteli ürün, profesyonel montaj ve ücretsiz keşif.">
+  <meta name="keywords" content="Mersin pimapen, PVC pencere, PVC kapı, sürme sistemleri, panjur, Penora">
+  <meta name="theme-color" content="#d90016">
+  <title>Penora | Pencere ve Kapı Sistemleri</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--red:#df0018;--dark:#171b22;--ink:#20242c;--muted:#68707c;--light:#f5f6f8;--white:#fff}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Manrope,Arial,sans-serif;color:var(--ink);background:#fff}
+    a{color:inherit;text-decoration:none}.container{width:min(1180px,92%);margin:auto}
+    .topbar{background:linear-gradient(110deg,#f7f7f8,#fff 48%,#f4f4f5);border-bottom:1px solid #e8e8eb}
+    .top-inner{min-height:92px;display:flex;align-items:center;justify-content:space-between;gap:25px}
+    .brand img{width:275px;max-width:100%;height:auto;display:block}
+    .top-info{display:flex;align-items:center;gap:34px}.info-item{display:flex;align-items:center;gap:12px;font-size:13px;color:#6b7078}
+    .info-item b{display:block;color:#171b22;font-size:16px}.info-icon{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;background:#ffe9ec;color:var(--red);font-size:20px}
+    .cta{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--red);color:#fff;border:0;border-radius:999px;padding:14px 23px;font-weight:800;transition:.2s;cursor:pointer}
+    .cta:hover{background:#b90014;transform:translateY(-2px)}
+    nav{background:var(--dark);color:white;position:sticky;top:0;z-index:20;box-shadow:0 8px 22px #1112}
+    .nav-inner{display:flex;align-items:center;justify-content:space-between;min-height:58px}
+    .nav-links{display:flex;align-items:center;gap:0}.nav-links a{padding:20px 23px;font-size:14px;font-weight:700;color:#f2f2f4;transition:.2s}
+    .nav-links a:hover,.nav-links a.active{background:var(--red)}.menu-btn{display:none;background:none;border:0;color:#fff;font-size:27px}
+    .hero{min-height:570px;background:linear-gradient(90deg,rgba(255,255,255,.94) 0%,rgba(255,255,255,.82) 34%,rgba(255,255,255,.05) 68%),url("assets/hero.png") center/cover no-repeat;display:flex;align-items:center}
+    .hero-copy{max-width:560px;padding:70px 0}.eyebrow{display:inline-block;background:#ffe8eb;color:var(--red);font-weight:800;border-radius:30px;padding:8px 15px;margin-bottom:16px}
+    h1{font-size:clamp(38px,5vw,64px);line-height:1.04;letter-spacing:-2.4px;margin:0 0 20px;color:#171b22}
+    .hero p{font-size:17px;line-height:1.8;color:#4f5661;max-width:480px;margin:0 0 28px}
+    .hero-actions{display:flex;gap:12px;flex-wrap:wrap}.btn-outline{border:1px solid #cbd0d6;border-radius:999px;padding:13px 22px;font-weight:800;background:#fff}
+    .trust{margin-top:-34px;position:relative;z-index:2;background:#fff;border-radius:16px;box-shadow:0 12px 40px #171b2218;display:grid;grid-template-columns:repeat(4,1fr);padding:22px 12px}
+    .trust-item{display:flex;align-items:center;justify-content:center;gap:12px;padding:8px 12px;border-right:1px solid #e4e6e9;font-weight:800;font-size:14px}.trust-item:last-child{border:0}.trust-icon{font-size:25px;color:var(--red)}
+    section{padding:86px 0}.section-head{text-align:center;max-width:690px;margin:0 auto 38px}.kicker{color:var(--red);font-weight:800;letter-spacing:2px;font-size:12px;text-transform:uppercase}
+    h2{font-size:clamp(28px,3vw,42px);letter-spacing:-1.3px;margin:10px 0 12px;color:#1b1f26}.section-head p{color:var(--muted);line-height:1.8;margin:0}
+    .products{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.product{border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 8px 30px #161b2412;border:1px solid #eceef1;transition:.25s}
+    .product:hover{transform:translateY(-6px);box-shadow:0 16px 35px #161b2420}.product-visual{height:180px;background:linear-gradient(135deg,#e9edf1,#cbd3dc);display:grid;place-items:center;color:#fff;font-size:64px;position:relative;overflow:hidden}
+    .product-visual:after{content:"";position:absolute;inset:18px;border:8px solid #fff9;box-shadow:inset 0 0 0 5px #6c7784;border-radius:3px}
+    .product:nth-child(2) .product-visual{background:linear-gradient(135deg,#b5c5d0,#647b8d)}.product:nth-child(3) .product-visual{background:linear-gradient(135deg,#e9e4dc,#9caaa9)}.product:nth-child(4) .product-visual{background:linear-gradient(135deg,#d7dce0,#59636d)}
+    .product-body{padding:20px}.product h3{font-size:17px;margin:0 0 8px}.product p{font-size:13px;line-height:1.7;color:var(--muted);margin:0 0 14px}.more{font-weight:800;color:var(--red);font-size:13px}
+    .about{background:var(--light)}.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:55px;align-items:center}
+    .about-visual{min-height:370px;border-radius:22px;background:url("assets/hero.png") center/cover;box-shadow:18px 18px 0 #e5e7eb}
+    .about-copy p{line-height:1.9;color:var(--muted)}.checks{display:grid;grid-template-columns:1fr 1fr;gap:13px;margin:25px 0}.checks span{font-weight:800;font-size:14px}.checks span:before{content:"✓";color:var(--red);font-size:18px;margin-right:9px}
+    .services{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.service{padding:27px;border:1px solid #eceef1;border-radius:16px}.service-icon{width:48px;height:48px;border-radius:14px;background:#ffe9ec;color:var(--red);display:grid;place-items:center;font-size:23px}.service h3{margin:17px 0 8px}.service p{color:var(--muted);line-height:1.7;font-size:14px;margin:0}
+    .banner{background:linear-gradient(110deg,#1b1f26,#303640 55%,#d90018);color:#fff;padding:48px 0}.banner-inner{display:flex;align-items:center;justify-content:space-between;gap:25px}.banner h2{color:#fff;margin:0 0 8px}.banner p{margin:0;color:#ffffffc9}
+    .contact-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:35px}.contact-card{background:#f6f7f8;border-radius:18px;padding:30px}.contact-line{display:flex;gap:14px;align-items:center;margin:20px 0}.contact-line .info-icon{flex:none}.contact-line small{display:block;color:var(--muted)}.contact-line b{font-size:16px}
+    form{display:grid;gap:13px}input,textarea{width:100%;border:1px solid #dfe2e6;border-radius:10px;padding:14px 15px;font:inherit;background:#fff}textarea{min-height:125px;resize:vertical}
+    footer{background:#15191f;color:#c9cdd3;padding:27px 0}.footer-inner{display:flex;justify-content:space-between;gap:20px;align-items:center;font-size:13px}.footer-brand{font-weight:800;color:white}
+    .whatsapp{position:fixed;right:22px;bottom:22px;z-index:30;width:58px;height:58px;border-radius:50%;display:grid;place-items:center;background:#20bd62;color:#fff;font-size:27px;box-shadow:0 8px 24px #0003}
+    @media(max-width:900px){.top-info{display:none}.products{grid-template-columns:repeat(2,1fr)}.trust{grid-template-columns:repeat(2,1fr);gap:8px}.trust-item:nth-child(2){border:0}.about-grid{gap:30px}.nav-links a{padding:19px 13px}}
+    @media(max-width:650px){.top-inner{min-height:75px}.brand img{width:220px}.top-inner>.cta{padding:11px 15px;font-size:12px}.menu-btn{display:block}.nav-inner{min-height:55px;flex-wrap:wrap}.nav-links{display:none;width:100%;flex-direction:column;align-items:stretch;padding:4px 0 12px}.nav-links.open{display:flex}.nav-links a{padding:13px 8px}.hero{min-height:590px;background-position:62% center;background-image:linear-gradient(90deg,rgba(255,255,255,.96),rgba(255,255,255,.82) 58%,rgba(255,255,255,.28)),url("assets/hero.png")}.hero-copy{padding:65px 0}.hero p{font-size:15px}.trust{margin-top:-20px;padding:14px 6px}.trust-item{font-size:11px;justify-content:flex-start;padding:9px 7px}.trust-icon{font-size:20px}section{padding:65px 0}.products{gap:12px}.product-visual{height:130px}.product-body{padding:14px}.product h3{font-size:14px}.product p{font-size:12px}.about-grid,.contact-grid{grid-template-columns:1fr}.about-visual{min-height:240px;grid-row:2}.checks{grid-template-columns:1fr}.services{grid-template-columns:1fr}.banner-inner{align-items:flex-start;flex-direction:column}.footer-inner{flex-direction:column;text-align:center}.hero h1{letter-spacing:-1.5px}}
+  </style>
+</head>
+<body>
+  <header class="topbar">
+    <div class="container top-inner">
+      <a class="brand" href="#anasayfa" aria-label="Penora ana sayfa"><img src="assets/logo.png" alt="Penora Pencere Sistemleri logosu"></a>
+      <div class="top-info">
+        <div class="info-item"><span class="info-icon">⌖</span><span><b>Mersin</b>Türkiye</span></div>
+        <div class="info-item"><span class="info-icon">☎</span><span><b>0546 139 64 44</b>Bilgi ve teklif hattı</span></div>
+      </div>
+      <a class="cta" href="tel:+905461396444">Teklif Al <span>→</span></a>
+    </div>
+  </header>
+  <nav>
+    <div class="container nav-inner">
+      <button class="menu-btn" aria-label="Menüyü aç" aria-expanded="false">☰</button>
+      <div class="nav-links">
+        <a class="active" href="#anasayfa">Ana Sayfa</a><a href="#kurumsal">Kurumsal</a><a href="#urunler">Ürünlerimiz</a><a href="#hizmetler">Hizmetlerimiz</a><a href="#iletisim">İletişim</a>
+      </div>
+      <a href="#iletisim" aria-label="İletişime geç" style="font-size:20px">⌕</a>
+    </div>
+  </nav>
+  <main>
+    <section class="hero" id="anasayfa">
+      <div class="container"><div class="hero-copy">
+        <span class="eyebrow">Pencere ve Kapı Sistemleri</span>
+        <h1>Daha Konforlu,<br>Daha Güvenli<br>Yaşam Alanları</h1>
+        <p>Modern tasarım, güçlü yalıtım ve uzun ömürlü PVC pencere ve kapı sistemleriyle yaşam alanlarınıza değer katıyoruz.</p>
+        <div class="hero-actions"><a class="cta" href="#urunler">Ürünleri İncele →</a><a class="btn-outline" href="#iletisim">Ücretsiz Keşif</a></div>
+      </div></div>
+    </section>
+    <div class="container trust">
+      <div class="trust-item"><span class="trust-icon">◇</span>Yüksek Yalıtım</div>
+      <div class="trust-item"><span class="trust-icon">✧</span>Uzun Ömürlü Kalite</div>
+      <div class="trust-item"><span class="trust-icon">⌂</span>Modern Tasarım</div>
+      <div class="trust-item"><span class="trust-icon">⚙</span>Profesyonel Montaj</div>
+    </div>
+    <section id="urunler">
+      <div class="container">
+        <div class="section-head"><span class="kicker">Ürünlerimiz</span><h2>Her Yapıya Uygun Pencere Sistemleri</h2><p>İhtiyacınıza ve mimarinize uygun çözümlerle evinizde konforu, enerji verimliliğini ve estetiği bir araya getiriyoruz.</p></div>
+        <div class="products">
+          <article class="product"><div class="product-visual">▣</div><div class="product-body"><h3>PVC Pencere Sistemleri</h3><p>Isı ve ses yalıtımını destekleyen, şık ve dayanıklı pencere çözümleri.</p><a class="more" href="#iletisim">Detaylı Bilgi →</a></div></article>
+          <article class="product"><div class="product-visual">▤</div><div class="product-body"><h3>Sürme Sistemleri</h3><p>Geniş açıklıklar ve ferah yaşam alanları için modern sürme çözümleri.</p><a class="more" href="#iletisim">Detaylı Bilgi →</a></div></article>
+          <article class="product"><div class="product-visual">▯</div><div class="product-body"><h3>Kapı Sistemleri</h3><p>Güvenlik, dayanıklılık ve tasarımı bir arada sunan kapı seçenekleri.</p><a class="more" href="#iletisim">Detaylı Bilgi →</a></div></article>
+          <article class="product"><div class="product-visual">▥</div><div class="product-body"><h3>Panjur Sistemleri</h3><p>Işık kontrolü, mahremiyet ve kullanım kolaylığı sağlayan sistemler.</p><a class="more" href="#iletisim">Detaylı Bilgi →</a></div></article>
+        </div>
+      </div>
+    </section>
+    <section class="about" id="kurumsal">
+      <div class="container about-grid">
+        <div class="about-copy"><span class="kicker">Neden Penora?</span><h2>Kaliteyi Detaylarda, Konforu Her Anınızda Hissedin</h2><p>Doğru ürün seçimi ve özenli uygulama, uzun yıllar memnuniyetin anahtarıdır. Projenizi dinliyor, ihtiyacınıza uygun pencere ve kapı çözümleri için keşiften montaja kadar yanınızda oluyoruz.</p><div class="checks"><span>Ücretsiz keşif desteği</span><span>İhtiyaca uygun çözümler</span><span>Özenli işçilik</span><span>Satış sonrası destek</span></div><a class="cta" href="tel:+905461396444">Bizi Hemen Arayın →</a></div>
+        <div class="about-visual" role="img" aria-label="Modern camlı mimari yapı"></div>
+      </div>
+    </section>
+    <section id="hizmetler">
+      <div class="container"><div class="section-head"><span class="kicker">Hizmetlerimiz</span><h2>Başından Sonuna Güvenilir Hizmet</h2><p>Projenizin her aşamasında şeffaf iletişim ve titiz uygulama anlayışı.</p></div>
+        <div class="services">
+          <article class="service"><div class="service-icon">⌖</div><h3>Keşif ve Danışmanlık</h3><p>Ölçülerinizi ve beklentilerinizi değerlendirerek doğru ürün konusunda yardımcı oluyoruz.</p></article>
+          <article class="service"><div class="service-icon">⚒</div><h3>Profesyonel Montaj</h3><p>Uygulama sürecinde detaylara önem veriyor, temiz ve özenli işçilik sunuyoruz.</p></article>
+          <article class="service"><div class="service-icon">♡</div><h3>Satış Sonrası Destek</h3><p>Ürünlerinizle ilgili sorularınızda ve ihtiyaçlarınızda ulaşabileceğiniz bir iletişim noktasıyız.</p></article>
+        </div>
+      </div>
+    </section>
+    <div class="banner"><div class="container banner-inner"><div><h2>Projeniz İçin Teklif Alın</h2><p>Ücretsiz keşif ve danışmanlık için hemen bizimle iletişime geçin.</p></div><a class="cta" style="background:#fff;color:#1b1f26" href="tel:+905461396444">0546 139 64 44 →</a></div></div>
+    <section id="iletisim">
+      <div class="container"><div class="section-head"><span class="kicker">İletişim</span><h2>Hayalinizdeki Pencere İçin Bize Ulaşın</h2><p>Sorularınız ve fiyat teklifi talepleriniz için bize telefonla ulaşabilir veya WhatsApp üzerinden yazabilirsiniz.</p></div>
+        <div class="contact-grid">
+          <div class="contact-card"><h3>İletişim Bilgileri</h3><div class="contact-line"><span class="info-icon">☎</span><div><small>Telefon</small><b>0546 139 64 44</b></div></div><div class="contact-line"><span class="info-icon">⌖</span><div><small>Hizmet Bölgesi</small><b>Mersin ve çevresi</b></div></div><div class="contact-line"><span class="info-icon">◷</span><div><small>Çalışma Saatleri</small><b>Bilgi almak için arayın</b></div></div><a class="cta" href="https://wa.me/905461396444" target="_blank" rel="noopener">WhatsApp'tan Yazın ↗</a></div>
+          <div class="contact-card"><h3>Hızlı Teklif Talebi</h3><form id="quoteForm"><input id="name" type="text" placeholder="Adınız Soyadınız" required><input id="phone" type="tel" placeholder="Telefon Numaranız" required><textarea id="message" placeholder="Hangi ürün veya hizmetle ilgileniyorsunuz?"></textarea><button class="cta" type="submit">WhatsApp ile Gönder →</button></form></div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer><div class="container footer-inner"><div class="footer-brand">PENORA · PENCERE SİSTEMLERİ</div><div>© <span id="year"></span> Penora. Tüm hakları saklıdır.</div><div>Mersin · 0546 139 64 44</div></div></footer>
+  <a class="whatsapp" href="https://wa.me/905461396444" target="_blank" rel="noopener" aria-label="WhatsApp ile iletişim">✆</a>
+  <script>
+    const menuBtn=document.querySelector('.menu-btn'), navLinks=document.querySelector('.nav-links');
+    menuBtn.addEventListener('click',()=>{const open=navLinks.classList.toggle('open');menuBtn.setAttribute('aria-expanded',String(open));});
+    navLinks.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{navLinks.classList.remove('open');menuBtn.setAttribute('aria-expanded','false');}));
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('quoteForm').addEventListener('submit',e=>{
+      e.preventDefault();
+      const name=document.getElementById('name').value.trim(), phone=document.getElementById('phone').value.trim(), message=document.getElementById('message').value.trim();
+      const body=`Merhaba, teklif almak istiyorum.%0AAd Soyad: ${encodeURIComponent(name)}%0ATelefon: ${encodeURIComponent(phone)}%0ADetay: ${encodeURIComponent(message)}`;
+      window.open(`https://wa.me/905461396444?text=${body}`,'_blank','noopener');
+    });
+  </script>
+</body>
+</html>
